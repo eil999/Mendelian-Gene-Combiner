@@ -2,7 +2,7 @@ print("thanks to your use!!!")
 #正式程序
 def ask_gene(gene):
     while True:
-        s = input(gene).upper().strip()
+        s = input(gene).strip()
         if s in ('AA','Aa','aa'):
             return s
         print("please input AA,Aa,aa,try again")#避免输入错误
